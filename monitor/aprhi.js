@@ -8,7 +8,8 @@
 "use strict";
 const B = "https://services1.arcgis.com/atxllciEI8CHWvwW/arcgis/rest/services/";
 // id de estación del OHMC -> código APRHI (id_origen en el OHMC)
-const CODIGO = { 58: "30238", 93: "30236", 67: "30444", 390: "30027", 389: "30026", 75: "30221", 98670: "30188", 751: "30187", 174264: "30196" };
+const CODIGO = { 58: "30238", 93: "30236", 67: "30444", 390: "30027", 389: "30026", 75: "30221", 98670: "30188", 751: "30187", 174264: "30196",
+  25: "30436", 31: "30083", 556: "30502", 746: "30180" }; // Agua de Oro, Ascochinga, Casa Grande, Río Saldán
 const DIAS_MAX = 10;
 
 async function consulta(capa, where, campos, orden) {
@@ -42,10 +43,28 @@ async function serie(id, tipo, dias, now) {
     return hs.concat(m10).filter(p => p.t > desde).sort((a, b) => a.t - b.t);
   }
   if (tipo === 26 || tipo === 90) {
-    return (await consulta("nivel10min_ultimas24hs_tab", `codigo='${cod}'`, "fecha,nivel_m", "fecha"))
-      .filter(a => a.nivel_m != null && a.fecha > desde).map(a => ({ t: a.fecha, v: +a.nivel_m }));
+    // La capa de 24 h dejó de actualizarse el 21/11/2026; la de 10 min (últimas 2 h) sigue al día y trae
+    // el mismo nivel en medicion_nivel_m. Se unen las dos y, si coinciden en horario, gana la de 2 h.
+    const pts = new Map();
+    try {
+      for (const a of await consulta("nivel10min_ultimas24hs_tab", `codigo='${cod}'`, "fecha,nivel_m", "fecha"))
+        if (a.nivel_m != null && a.fecha > desde) pts.set(a.fecha, +a.nivel_m);
+    } catch (e) { /* sigue con la capa de 2 h */ }
+    for (const a of await consulta("lluvia_10_min_ultimas_2_hs", `codigo_estacion='${cod}'`, "fecha_medicion,medicion_nivel_m", "fecha_medicion"))
+      if (a.medicion_nivel_m != null && a.fecha_medicion > desde) pts.set(a.fecha_medicion, +a.medicion_nivel_m);
+    return [...pts].map(([t, v]) => ({ t, v })).sort((a, b) => a.t - b.t);
   }
   throw new Error("variable " + tipo + " no disponible en el portal APRHI");
 }
 
-module.exports = { serie, CODIGO };
+// Coordenadas de las estaciones (id OHMC -> { lat, lon }) según la capa de 10 min
+async function coordenadas(ids) {
+  const cods = ids.map(id => CODIGO[id]).filter(Boolean);
+  if (!cods.length) return {};
+  const filas = await consulta("lluvia_10_min_ultimas_2_hs", `codigo_estacion IN (${cods.map(c => `'${c}'`).join(",")})`, "codigo_estacion,latitud,longitud", "fecha_medicion DESC");
+  const porCod = {}; for (const a of filas) if (!porCod[a.codigo_estacion] && a.latitud != null) porCod[a.codigo_estacion] = { lat: +a.latitud, lon: +a.longitud };
+  const out = {}; for (const id of ids) if (porCod[CODIGO[id]]) out[id] = porCod[CODIGO[id]];
+  return out;
+}
+
+module.exports = { serie, coordenadas, CODIGO };
