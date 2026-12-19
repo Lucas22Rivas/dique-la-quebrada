@@ -10,6 +10,8 @@
 <body class="is-web">
 <a href="index.html" class="volver-centro" style="position:fixed;left:14px;bottom:16px;z-index:9999;display:inline-flex;gap:6px;align-items:center;background:#173c5a;color:#fff;border-radius:999px;padding:7px 13px;font:600 13px Inter,system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.35)">≋ HIDRA · volver al Centro</a>
 <title>HIDRA · Tablero detallado · Dique La Quebrada</title>
+<meta name="claude:search" content="Tablero de monitoreo del Dique La Quebrada en Río Ceballos, Córdoba: nivel del embalse, lluvias en la cuenca, pronóstico y parte diario. Incluye un simulador de crecidas con un modelo de escurrimiento calibrado, un registro de lluvias editable y un mapa 3D de las zonas de amenaza de inundación.">
+
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -428,8 +430,8 @@ button:hover{border-color:var(--water)}
     <div class="inputs">
       <div class="field">
         <label for="curLevel">Nivel del embalse (m respecto del vertedero)</label>
-        <input type="number" id="curLevel" step="0.05" value="-1.20">
-        <span class="note" id="levelNote">Sensor APRHI (OHMC), 16/11/2026 11:40</span>
+        <input type="number" id="curLevel" step="0.05" value="-1.91">
+        <span class="note" id="levelNote">Sensor APRHI (vía OHMC), dato del 19/12/2026 01:40 (hora de Córdoba)</span>
       </div>
       <div class="field">
         <label for="curDate">Fecha</label>
@@ -632,8 +634,8 @@ button:hover{border-color:var(--water)}
 <!-- Situación actual -->
 <section class="sec" id="parte">
   <div class="sec-h">
-    <span class="tag">Parte del día · lunes 16 de noviembre de 2026</span>
-    <h2>Alerta naranja hoy: el dique a −1,20 m absorbe unos 90 mm</h2>
+    <span class="tag">Parte del día · sábado 19 de diciembre de 2026</span>
+    <h2>Alerta naranja por tormentas en Córdoba hasta la madrugada del domingo (60 a 100 mm): con el dique a −1,91 m, aun con 100 mm subiría cerca de medio metro, sin verter</h2>
   </div>
   <div class="cols">
     <div class="stack">
@@ -641,38 +643,39 @@ button:hover{border-color:var(--water)}
       <div class="tablewrap"><table>
         <thead><tr><th>Fecha</th><th>Cota</th><th>Respecto del vertedero</th><th>Fuente</th></tr></thead>
         <tbody>
-          <tr><td>2/11</td><td class="num">32,95 m</td><td class="num">−1,05 m</td><td>APRHI</td></tr>
-          <tr><td>12–13/11</td><td class="num">32,37 m</td><td class="num">−1,63 m</td><td>Cooperativa / Diques de Córdoba</td></tr>
-          <tr><td>14/11</td><td class="num">32,60 m</td><td class="num">−1,40 m</td><td>Sensor APRHI (informe municipal)</td></tr>
-          <tr><td>15/11 21:20</td><td class="num">32,76 m</td><td class="num">−1,24 m</td><td>Sensor APRHI, vía OHMC</td></tr>
-          <tr class="hl"><td>16/11 11:40</td><td class="num">32,80 m</td><td class="num">−1,20 m</td><td>Sensor APRHI, vía OHMC</td></tr>
+          <tr><td>16/12 23:00</td><td class="num">32,01 m</td><td class="num">−1,99 m</td><td>Sensor APRHI, vía OHMC</td></tr>
+          <tr><td>17/12 12:00</td><td class="num">32,00 m</td><td class="num">−2,00 m</td><td>Sensor APRHI, vía OHMC</td></tr>
+          <tr><td>17/12 22:50</td><td class="num">32,03 m</td><td class="num">−1,97 m</td><td>Sensor APRHI, vía OHMC</td></tr>
+          <tr><td>18/12 21:50</td><td class="num">32,08 m</td><td class="num">−1,92 m</td><td>Sensor APRHI, vía OHMC</td></tr>
+          <tr class="hl"><td>19/12 01:40</td><td class="num">32,09 m</td><td class="num">−1,91 m</td><td>Sensor APRHI, vía OHMC</td></tr>
         </tbody>
       </table></div>
-      <p class="note">Desde la tormenta del 13 al 14 el dique sigue subiendo despacio por el aporte de la cuenca: 6 cm en las últimas 24 h, sin lluvia desde el sábado (0 mm el domingo y el lunes a la mañana en Cuenca Alta Colanchanga y Los Hornillos). La lluvia antecedente en la cuenca es de 67 mm: el suelo está húmedo y la próxima lluvia va a escurrir bastante más que la del viernes.</p>
+      <p class="note">El dique marca <b>−1,91 m</b> (cota 32,09 m, dato de la 01:40 del sábado) y sigue subiendo despacio por la lluvia del viernes: en 24 h pasó de −1,97 a −1,91 m, <b>6 cm</b>, y desde el 16/12 subió 8 cm. El viernes cayeron <b>17,4 mm en Cuenca Alta Colanchanga y 16,0 en Los Hornillos</b> (las dos estaciones de la cuenca), 18,2 en La Estancita y 11,8 en Los Quebrachitos; el sábado, hasta la 01:49, 0 mm en las cuatro. La lluvia antecedente que usa el robot es de <b>18 mm</b> (CN 40, suelo todavía seco). <b>Ojo con los datos en vivo:</b> el robot corre cada 10 minutos y sus corridas terminan bien, pero el estado publicado quedó congelado en la 01:49 del sábado (unas 13,5 h de atraso a las 15:25), así que no hay datos de lluvia, ríos ni radar de la mañana y la tarde de hoy. El OHMC sigue sin entregar la cámara del río, el historial, el archivo histórico y la evapotranspiración (error 404 del visor público).</p>
     </div>
     <div class="stack">
       <h3>Pronóstico (SMN y modelos)</h3>
       <div class="tablewrap"><table class="kv">
         <tbody>
-          <tr class="hl"><td>Lun 16</td><td><b class="c-warn">Alerta naranja por tormentas</b> en toda la provincia, desde la siesta hasta la madrugada del martes: 80 a 120 mm, que pueden superarse en forma puntual, con granizo y ráfagas de más de 90 km/h</td></tr>
-          <tr><td>Mar 17</td><td>Mejora, menos inestable; los modelos dan unos 9 mm, casi todo en la madrugada</td></tr>
-          <tr><td>Mié 18</td><td>Posibles lluvias de madrugada (unos 8 mm según los modelos, sin aviso del SMN)</td></tr>
+          <tr><td>Vie 18</td><td>Rigió la alerta por tormentas del SMN. En la cuenca cayeron 16 a 17 mm</td></tr>
+          <tr class="hl"><td>Sáb 19</td><td><b>Alerta naranja por tormentas</b> para la provincia de Córdoba desde las 15:00 hasta las 02:59 del domingo, según TN (vía Examedia): tormentas fuertes o severas, granizo, ráfagas de más de 90 km/h y <b>60 a 100 mm</b> acumulados, puntualmente más. En Córdoba Capital, 17° a 28°</td></tr>
+          <tr><td>Dom 20</td><td>Baja probabilidad de tormentas aisladas a la mañana y después inestable (SMN, pronóstico agropecuario). Lluvias débiles; 19° a 32° en Córdoba Capital</td></tr>
+          <tr><td>Lun 21</td><td>Caluroso, 23° a 34°, nublado; inestable hacia la tarde o noche en el noreste provincial. Sin milímetros</td></tr>
+          <tr><td>Mar 22</td><td>Lluvias moderadas y algo más fresco, 22° a 27° en Córdoba Capital (Cadena 3). Sin milímetros</td></tr>
         </tbody>
       </table></div>
-      <p class="note">Los modelos meteorológicos (Open-Meteo) dan unos 43 mm en 48 h para la cuenca, bastante menos que el aviso del SMN. En el registro de lluvias el pronóstico se cargó con 120 mm, el límite superior del aviso, como criterio preventivo.</p>
+      <p class="note">El sitio del SMN no respondió (error 402 en las alertas y 503 en sus datos), así que la alerta se tomó de la prensa que cita al SMN y no se pudo confirmar en la fuente ni ver qué departamentos abarca: el texto habla de toda la provincia, sin nombrar a Colón ni a las Sierras Chicas. Las fuentes no coinciden: Cadena 3, a las 12:00, decía que no había alertas para Córdoba y que no se esperaban lluvias hoy, y el pronóstico agropecuario del SMN del viernes daba baja probabilidad de tormentas aisladas para el sábado. En el registro de lluvias se cargaron <b>100 mm</b> en 48 h, el límite superior de la alerta, para ver el peor caso del rango.</p>
     </div>
   </div>
   <div class="callout">
-    <span class="t">Lectura para el lunes 16 a la noche</span>
-    <p>El colchón actual es de <b class="num">0,35 hm³</b>. Con 67 mm de lluvia antecedente el suelo está húmedo (CN 55), y según el modelo calibrado el dique absorbe <b>unos 90 mm</b> antes de verter.</p>
+    <span class="t">Lectura para el sábado 19 al martes 22</span>
+    <p>Con el dique a −1,91 m el colchón es de <b class="num">0,54 hm³</b>. Con la lluvia antecedente en 18 mm (CN 40), según el modelo calibrado el dique absorbe <b>unos 160 mm</b> antes de verter (el robot da 160 mm). Si el suelo estuviera más húmedo de lo que dice ese número (API 40 mm, CN 47), serían <b>unos 131 mm</b>. Hay que tener en cuenta que, con la tormenta de hoy, el suelo se va a mojar y el margen para una segunda tormenta va a ser menor.</p>
     <ul>
-      <li><b>Con 40 a 60 mm</b> (lo que dan los modelos): el dique sube 20 a 30 cm y no vierte.</li>
-      <li><b>Con 80 mm</b> (piso del aviso): sube unos 80 cm y queda cerca de −0,4 m, sin verter.</li>
-      <li><b>Con 100 mm</b> empieza a verter: unos 0,13 hm³ pasan al río, con picos de 14 a 17 m³/s.</li>
-      <li><b>Con 120 mm</b> (techo del aviso): vierte unos 0,46 hm³, con picos de 40 a 60 m³/s si la lluvia cae en 6 a 12 horas.</li>
+      <li><b>Con 60 mm</b> (el piso de la alerta): escurren 2,1 mm, unos 0,08 hm³, y sube unos 29 cm, hasta −1,62 m. Da lo mismo con CN 40 que con CN 47.</li>
+      <li><b>Con 100 mm</b> (el techo de la alerta, lo cargado en el registro): con CN 40 escurren 3,5 mm, unos 0,13 hm³, y sube unos 48 cm, hasta −1,43 m; con CN 47 escurren 5,4 mm, 0,20 hm³, y sube unos 73 cm, hasta −1,18 m. <b>No vierte.</b></li>
+      <li><b>Con 150 mm</b> en 12 h (si una celda severa se descarga sobre la cuenca y supera la alerta): con CN 40 sube unos 1,54 m, hasta −0,37 m, sin verter; con CN 47 <b>vierte</b> unos 0,28 hm³ (pico de 30 m³/s). <b>Con 200 mm</b> vierte en los dos casos (0,56 a 1,19 hm³, picos de 51 a 91 m³/s).</li>
     </ul>
-    <p class="note">La tormenta del 13–14/11 (68 mm en la cuenca, con el suelo seco) hizo subir el dique unos 40 cm. Ahora el suelo está húmedo y la misma lluvia rinde más.</p>
-    <p>El techo del aviso supera lo que puede absorber el dique. Conviene avisar hoy a Defensa Civil para tener listo el corte de vados y consultar a APRHI si corresponde una descarga preventiva antes de la noche. Seguir el radar y los pluviómetros: si la lluvia en la cuenca pasa de 70–80 mm, el vertido es probable.</p>
+    <p class="note">Con lo que da la alerta, el dique no llega al vertedero: quedaría entre 1,2 y 1,6 m por debajo. El riesgo real está en las celdas puntuales que superen los 130 a 160 mm sobre la cuenca alta, y en los arroyos que bajan directo a Río Ceballos y Unquillo sin pasar por el dique.</p>
+    <p>A la 01:49 (último estado publicado) el robot estaba en <b>Normal</b>, sin motivos. Por el dique <b>no hace falta pedir una descarga preventiva a APRHI</b>. Como la alerta naranja abarca la provincia y el robot no está publicando datos frescos, conviene que <b>Defensa Civil de Río Ceballos esté al tanto de la alerta</b> por los arroyos y las crecidas repentinas, y <b>consultar a APRHI</b> si en la cuenca se superan los 100 mm o si el dique sube más de 1 m.</p>
   </div>
 </section>
 
@@ -997,7 +1000,7 @@ button:hover{border-color:var(--water)}
     <div><b>Cooperativa de Obras y Servicios de Río Ceballos</b><span>Planta potabilizadora La Quebrada, restricciones de consumo (Ordenanza 2495/2018).</span><nav><a href="https://www.cooprc.com.ar/" target="_blank" rel="noopener">cooprc.com.ar</a></nav></div>
     <div><b>Omixom · red de pluviómetros</b><span>Operador de las estaciones automáticas que usa APRHI.</span><nav><a href="https://www.omixom.com/" target="_blank" rel="noopener">omixom.com</a></nav></div>
     <div><b>APRHI · SIHM y Portal de Información Hídrica</b><span>243 estaciones automáticas con lecturas cada 10 minutos.</span><nav><a href="https://opendata.fi.uncoma.edu.ar/jornadasIDERA/trabajos/Suaya_et_al_SIHM.pdf" target="_blank" rel="noopener">Descripción del sistema</a></nav></div>
-    <div><b>Datos de esta actualización (16/11/2026)</b><span>Nivel del dique y lluvias del robot (APRHI/OHMC) y alerta naranja del SMN para el lunes 16.</span><nav><a href="https://lucas22rivas.github.io/dique-la-quebrada/data/estado.json" target="_blank" rel="noopener">Datos del robot</a><a href="https://eldoce.tv/actualidad/2026/11/16/la-hora-clave-por-la-llegada-tormentas-severas-con-granizo-a-cordoba-hay-alerta-naranja/" target="_blank" rel="noopener">Alerta naranja (El Doce)</a><a href="https://www.cronista.com/informacion-gral/se-aproxima-una-fuerte-tormenta-este-lunes-16-de-noviembre-se-esperan-hasta-120-mm-de-lluvia-granizo-y-rafagas-de-viento-de-mas-de-90-kmh-en-cordoba/" target="_blank" rel="noopener">Aviso del SMN (El Cronista)</a><a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">Alertas SMN</a></nav></div>
+    <div><b>Datos de esta actualización (19/12/2026)</b><span>Nivel del dique (01:40) y lluvias del último estado que publicó el robot (01:49 del sábado, APRHI/OHMC; desde entonces el estado publicado no se actualizó aunque las corridas terminan bien). El sitio del SMN no respondió (error 402/503): la alerta naranja y el pronóstico se tomaron de la prensa que cita al SMN y del pronóstico agropecuario del SMN.</span><nav><a href="https://lucas22rivas.github.io/dique-la-quebrada/data/estado.json" target="_blank" rel="noopener">Datos del robot</a><a href="https://www.smn.gob.ar/pronostico/?loc=4864" target="_blank" rel="noopener">Pronóstico SMN (elegir Río Ceballos)</a><a href="https://www.smn.gob.ar/alertas_area?loc=811" target="_blank" rel="noopener">Alertas SMN para Córdoba</a><a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">Alertas SMN</a><a href="https://www.examedia.com.ar/portada/post/88457003" target="_blank" rel="noopener">Alerta naranja del 19/12 (Examedia, vía TN)</a><a href="https://www.cadena3.com/noticia/clima/clima-en-cordoba-como-seguira-el-tiempo-este-sabado-19-de-diciembre_623306" target="_blank" rel="noopener">Pronóstico del 19/12 (Cadena 3)</a><a href="https://ruralnet.com.ar/pronostico-19-21-diciembre-2026/" target="_blank" rel="noopener">Pronóstico agropecuario SMN 19 al 21/12 (Ruralnet)</a><a href="https://github.com/Lucas22Rivas/dique-la-quebrada/actions" target="_blank" rel="noopener">Corridas del robot</a></nav></div>
   </div>
 </section>
 
@@ -1057,13 +1060,13 @@ function simulate(o){
 // ---------- Registro de lluvias ----------
 const STATIONS=["Cuenca Alta Colanchanga","Los Hornillos","La Estancita (Salsipuedes)","Aº Los Quebrachitos (Unquillo)"];
 function isoDay(off){const d=new Date($("curDate").value||new Date());d.setDate(d.getDate()+off);return d.toISOString().slice(0,10)}
-const DATA_DATE="2026-11-16"; const K="_"+DATA_DATE;
-function exampleRows(){const ex=[["2026-11-10",[0,0,0,0]],["2026-11-11",[0,0,0,0]],["2026-11-12",[0,0,0,0]],["2026-11-13",[46.2,61.2,35.8,53.6]],["2026-11-14",[12.8,14.6,7.2,12.6]],["2026-11-15",[0,0,0,0.2]],["2026-11-16",[0,0,0,0]]];return ex.map(e=>({date:e[0],v:e[1].slice()}))}
-const FC0=[120,120,120,120];
+const DATA_DATE="2026-12-19"; const K="_"+DATA_DATE;
+function exampleRows(){const ex=[["2026-12-13",[4.6,5.2,4.6,3.6]],["2026-12-14",[0.8,0.8,1.2,1.6]],["2026-12-15",[0,0,0,0]],["2026-12-16",[0,0,0,0]],["2026-12-17",[0,0,0,0]],["2026-12-18",[17.4,16,18.2,11.8]],["2026-12-19",[0,0,0,0]]];return ex.map(e=>({date:e[0],v:e[1].slice()}))}
+const FC0=[100,100,100,100];
 let rows=store.get("lq_rain"+K,null);
 let fc=store.get("lq_fc"+K,FC0.slice());
 $("curDate").value=store.get("lq_date"+K,DATA_DATE);
-$("curLevel").value=store.get("lq_level"+K,-1.20);
+$("curLevel").value=store.get("lq_level"+K,-1.91);
 if(!rows)rows=exampleRows();
 const avg=a=>{const v=a.filter(x=>x!==""&&x!=null&&!isNaN(x)).map(Number);return v.length?v.reduce((s,x)=>s+x,0)/v.length:0};
 const avgB=a=>avg(a.slice(0,2)); // promedio de la cuenca: Colanchanga y Los Hornillos
@@ -1298,18 +1301,18 @@ renderRain();render15();runSim();update();
 </script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
-<script src="mapdata.js?v=mwjrwyti"></script>
-<script src="map3d.js?v=mwjrwyti"></script>
+<script src="mapdata.js?v=mxur5zm4"></script>
+<script src="map3d.js?v=mxur5zm4"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-<script src="monitor/nowcast.js?v=mwjrwyti"></script>
-<script src="radar.js?v=mwjrwyti"></script>
-<script src="monitor/engine.js?v=mwjrwyti"></script>
-<script src="monitor/ui.js?v=mwjrwyti"></script>
-<script src="monitor/historia-ui.js?v=mwjrwyti"></script>
-<script src="monitor/camara.js?v=mwjrwyti"></script>
-<script src="monitor/red-ui.js?v=mwjrwyti"></script>
-<script src="rio3d-data.js?v=mwjrwyti"></script>
-<script src="rio3d.js?v=mwjrwyti"></script>
+<script src="monitor/nowcast.js?v=mxur5zm4"></script>
+<script src="radar.js?v=mxur5zm4"></script>
+<script src="monitor/engine.js?v=mxur5zm4"></script>
+<script src="monitor/ui.js?v=mxur5zm4"></script>
+<script src="monitor/historia-ui.js?v=mxur5zm4"></script>
+<script src="monitor/camara.js?v=mxur5zm4"></script>
+<script src="monitor/red-ui.js?v=mxur5zm4"></script>
+<script src="rio3d-data.js?v=mxur5zm4"></script>
+<script src="rio3d.js?v=mxur5zm4"></script>
 
 </body>
 </html>
