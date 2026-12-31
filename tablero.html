@@ -430,8 +430,8 @@ button:hover{border-color:var(--water)}
     <div class="inputs">
       <div class="field">
         <label for="curLevel">Nivel del embalse (m respecto del vertedero)</label>
-        <input type="number" id="curLevel" step="0.05" value="-2.77">
-        <span class="note" id="levelNote">Sensor APRHI (vía OHMC), dato del 30/12/2026 14:30 (hora de Córdoba)</span>
+        <input type="number" id="curLevel" step="0.05" value="-2.76">
+        <span class="note" id="levelNote">Sensor APRHI (vía OHMC), dato del 31/12/2026 14:20 (hora de Córdoba)</span>
       </div>
       <div class="field">
         <label for="curDate">Fecha</label>
@@ -634,8 +634,8 @@ button:hover{border-color:var(--water)}
 <!-- Situación actual -->
 <section class="sec" id="parte">
   <div class="sec-h">
-    <span class="tag">Parte del día · miércoles 30 de diciembre de 2026</span>
-    <h2>El temporal de anoche pegó en la ciudad de Córdoba y casi no dejó lluvia en la cuenca; el dique está en −2,77 m, aguanta unos 160 mm antes de verter y no se espera lluvia para las próximas 48 h</h2>
+    <span class="tag">Parte del día · jueves 31 de diciembre de 2026</span>
+    <h2>El año cierra sin lluvia en la cuenca y sin alertas para Córdoba; el dique dejó de bajar, está en −2,76 m y aguanta unos 167 mm antes de verter</h2>
   </div>
   <div class="cols">
     <div class="stack">
@@ -643,41 +643,41 @@ button:hover{border-color:var(--water)}
       <div class="tablewrap"><table>
         <thead><tr><th>Fecha</th><th>Cota</th><th>Respecto del vertedero</th><th>Fuente</th></tr></thead>
         <tbody>
-          <tr><td>26/12 12:30</td><td class="num">31,70 m</td><td class="num">−2,30 m</td><td>Sensor APRHI, vía OHMC</td></tr>
           <tr><td>27/12 15:40</td><td class="num">31,54 m</td><td class="num">−2,46 m</td><td>Sensor APRHI, vía OHMC</td></tr>
           <tr><td>28/12 15:30</td><td class="num">31,39 m</td><td class="num">−2,61 m</td><td>Sensor APRHI, vía OHMC</td></tr>
           <tr><td>29/12 13:40</td><td class="num">31,27 m</td><td class="num">−2,73 m</td><td>Sensor APRHI, vía OHMC</td></tr>
-          <tr class="hl"><td>30/12 14:30</td><td class="num">31,23 m</td><td class="num">−2,77 m</td><td>Sensor APRHI, vía OHMC</td></tr>
+          <tr><td>30/12 14:30</td><td class="num">31,23 m</td><td class="num">−2,77 m</td><td>Sensor APRHI, vía OHMC</td></tr>
+          <tr class="hl"><td>31/12 14:20</td><td class="num">31,24 m</td><td class="num">−2,76 m</td><td>Sensor APRHI, vía OHMC</td></tr>
         </tbody>
       </table></div>
-      <p class="note">El dique marca <b>−2,77 m</b> (cota 31,23 m, dato de las 14:30 del miércoles) y sigue <b>bajando, pero más despacio</b>: 4 cm en 24 h, unos 0,01 hm³, contra 13 cm el día anterior. Desde el sábado al mediodía bajó 47 cm. Los datos no dicen por qué baja; si es una maniobra de válvulas, lo puede confirmar APRHI. En las últimas 24 h cayeron <b>2,8 mm</b> en Cuenca Alta Colanchanga y <b>2,4 mm</b> en Los Hornillos. En los últimos 7 días suman 20,8 y 18,4 mm. El robot publica una lluvia antecedente de <b>12 mm</b>, pero sin el historial del OHMC suma solo los últimos 5 días y queda corta. El cálculo del modelo, con las lluvias diarias desde el 13/12 que quedaron en los partes anteriores, da <b>27 mm</b> (CN 43), que es lo que se usa en esta lectura. El robot publica (estado de las 14:49), pero hoy <b>fallaron cinco corridas</b>: las de las 10:59, 11:59, 12:19, 12:29 y 13:49, todas en el paso que publica el sitio. Desde las 13:59 no hubo más fallas hasta el cierre de este parte. Además <b>sigue sin poder leer las celdas de tormenta del radar</b> (acceso denegado, error 403), y el OHMC no entrega la cámara de Puente San José, el historial, el archivo histórico ni la evapotranspiración. Los pluviómetros de la cuenca, el nivel del dique y los sensores del río sí llegan; en el estado de las 14:09 el último dato era de las 12:50, y a las 14:49 ya se habían actualizado. Puente Amuchástegui marca 0,38 m (su mínimo de las últimas 24 h) y Puente San José 0,33 m.</p>
+      <p class="note">El dique marca <b>−2,76 m</b> (cota 31,24 m, dato de las 14:20 del jueves) y está <b>estable</b>: 1 cm más que ayer a la misma hora, una diferencia que entra en la oscilación normal del sensor. Venía de bajar 4 cm el día anterior y 13 cm el previo; desde el domingo a la tarde bajó 30 cm. En las últimas 24 h <b>no llovió</b> en Cuenca Alta Colanchanga ni en Los Hornillos (0 mm en las dos). En los últimos 7 días suman 16,8 y 14,4 mm. El robot publica una lluvia antecedente de <b>3 mm</b>, pero sin el historial del OHMC suma solo los últimos 5 días y queda corta. El cálculo del modelo, con las lluvias diarias desde el 13/12 que quedaron en los partes anteriores, da <b>25 mm</b> (CN 42), que es lo que se usa en esta lectura. El robot publica (estado de las 14:29), pero hoy <b>fallaron cinco corridas</b>: las de las 4:09, 8:49, 10:49, 11:39 y 13:09. En las tres últimas se pudo comprobar que falló el paso que publica el sitio; después de cada una, el robot siguió solo. Además <b>sigue sin poder leer las celdas de tormenta del radar</b> (acceso denegado, error 403), y el OHMC no entrega la cámara de Puente San José, el historial, el archivo histórico ni la evapotranspiración. Los pluviómetros de la cuenca, el nivel del dique y los sensores del río sí llegan. Puente Amuchástegui marca 0,41 m (entre 0,21 y 0,43 m en las últimas 24 h) y Puente San José 0,31 m.</p>
     </div>
     <div class="stack">
       <h3>Pronóstico (SMN y modelos)</h3>
       <div class="tablewrap"><table class="kv">
         <tbody>
-          <tr class="hl"><td>Mié 30</td><td>18° a 25°, sin lluvias previstas para el resto del día. <b>Alerta amarilla del SMN por viento</b> del sur: 30 a 50 km/h, con ráfagas de 60 a 75 km/h, hasta las 21</td></tr>
-          <tr><td>Jue 31</td><td>15° a 28°, parcialmente nublado. El SMN espera que mejore</td></tr>
-          <tr><td>Vie 1</td><td>17° a 29°, algunas nubes</td></tr>
-          <tr><td>Sáb 2</td><td>19° a 29°, cubierto</td></tr>
-          <tr><td>Dom 3</td><td>20° a 30°, probables lluvias ligeras</td></tr>
+          <tr class="hl"><td>Jue 31</td><td>14° a 27°, soleado y sin lluvias. <b>Sin alertas del SMN para Córdoba</b></td></tr>
+          <tr><td>Vie 1</td><td>16° a 29°, despejado o algo nublado, sin lluvias</td></tr>
+          <tr><td>Sáb 2</td><td>18° a 30°, mayormente nublado, sin lluvias anunciadas</td></tr>
+          <tr><td>Dom 3</td><td>22° a 32°, <b>probables lluvias moderadas</b> (sin milímetros publicados)</td></tr>
+          <tr><td>Lun 4</td><td>21° a 31°, probables lluvias ligeras</td></tr>
         </tbody>
       </table></div>
-      <p class="note"><b>Según la lista más reciente que se pudo leer, la alerta que alcanza a la zona es por viento, no por lluvia.</b> La lista de zonas del SMN que publica Ruralnet (actualizada a las 12:20) pone a la zona serrana de <b>Colón</b>, el departamento de Río Ceballos, en alerta amarilla por viento. En la alerta amarilla por tormentas, con <b>30 a 70 mm</b>, de Córdoba figuran solo el norte provincial y San Justo; según Perfil, regía hasta las 15. <b>Las fuentes no coinciden del todo:</b> el resumen de un buscador atribuye a Vía País que Colón también estaba en la amarilla por tormentas; esa nota no se pudo abrir para comprobarlo. Para el norte de Córdoba, el SMN esperaba tormentas a la mañana y después menos nubes. Las temperaturas de la tabla son para la ciudad de Córdoba, de Cadena 3. El sitio del SMN no se pudo leer directamente: <b>conviene confirmar las alertas en su página.</b> El modelo Open-Meteo que usa el robot también da <b>0 mm en 48 h</b> para la cuenca, así que en el registro de lluvias se cargó <b>0</b>. <b>Sobre el temporal del martes a la noche:</b> en el sudoeste de la ciudad de Córdoba se midieron 49,5 mm, con granizo y crecida del Suquía. En Río Ceballos un especialista citado por Infobae dijo que no llovió en ese período, y los pluviómetros de la cuenca sumaron menos de 3 mm.</p>
+      <p class="note"><b>Hoy no hay alertas para la zona.</b> Según la lista del SMN que publica Ruralnet, las alertas amarillas del 31/12 son para Jujuy (tormentas), Santa Cruz y Tierra del Fuego (viento); Cadena 3 tampoco registra alertas para la provincia de Córdoba. El pronóstico oficial para el agro que reproduce Ruralnet (emitido el miércoles 30) no menciona lluvias del jueves al sábado ni en el norte ni en el sur de Córdoba. Las temperaturas de la tabla y lo previsto para el domingo y el lunes son para la ciudad de Córdoba, de Cadena 3, que no aclara de qué servicio las toma. El sitio del SMN no se consultó directamente, porque rechaza las lecturas automáticas: <b>conviene confirmar las alertas en su página.</b> El modelo Open-Meteo que usa el robot da <b>0,2 mm en 48 h</b> para la cuenca, casi nada, así que en el registro de lluvias se cargó <b>0</b>. <b>Lo que hay que seguir es el domingo 3</b>, que queda fuera de esas 48 h.</p>
     </div>
   </div>
   <div class="callout">
-    <span class="t">Lectura para el miércoles 30 al viernes 1</span>
-    <p>Con el dique a −2,77 m el colchón es de <b class="num">0,76 hm³</b>. Con la lluvia antecedente en 27 mm (CN 43), según el modelo calibrado el dique absorbe <b>unos 160 mm</b> antes de verter (el robot y el recuadro del principio dan unos 187, porque cuentan solo las lluvias de los últimos 5 a 7 días). Con el suelo más mojado (por ejemplo, lluvia antecedente de 50 mm, CN 50), serían <b>unos 134 mm</b>.</p>
+    <span class="t">Lectura para el jueves 31 al sábado 2</span>
+    <p>Con el dique a −2,76 m el colchón es de <b class="num">0,76 hm³</b>. Con la lluvia antecedente en 25 mm (CN 42), según el modelo calibrado el dique absorbe <b>unos 167 mm</b> antes de verter (el robot da 205 y el recuadro del principio puede dar entre 191 y 205, porque cuentan solo las lluvias de los últimos 5 a 7 días). Con el suelo más mojado (por ejemplo, lluvia antecedente de 50 mm, CN 50), serían <b>unos 134 mm</b>.</p>
     <ul>
       <li><b>Con 0 mm</b> (lo pronosticado para 48 h): no hay escurrimiento por lluvia y el dique no sube. <b>No vierte.</b></li>
-      <li><b>Con 30 mm</b> en 12 h: escurren 1,1 mm, 0,04 hm³, y sube unos 15 cm, hasta −2,62 m. <b>No vierte.</b></li>
-      <li><b>Con 70 mm</b> en 12 h: escurren 2,5 mm, 0,09 hm³, y sube unos 36 cm, hasta −2,41 m, incluso con CN 50. <b>No vierte.</b></li>
-      <li><b>Con 100 mm</b> en 12 h: sube unos 50 cm, hasta −2,26 m; con CN 50 llega a −1,64 m. No vierte.</li>
-      <li><b>Con 160 mm</b> en 24 h: con CN 43 queda casi lleno, a unos 14 cm del vertedero; con CN 50 <b>vierte</b> unos 0,44 hm³, con un pico de <b>26 m³/s</b> (35 cm sobre el vertedero).</li>
+      <li><b>Con 30 mm</b> en 12 h: escurren 1,1 mm, 0,04 hm³, y sube unos 15 cm, hasta −2,61 m. <b>No vierte.</b></li>
+      <li><b>Con 70 mm</b> en 12 h: escurren 2,5 mm, 0,09 hm³, y sube unos 36 cm, hasta −2,40 m, incluso con CN 50. <b>No vierte.</b></li>
+      <li><b>Con 100 mm</b> en 12 h: sube unos 50 cm, hasta −2,26 m; con CN 50 llega a −1,63 m. No vierte.</li>
+      <li><b>Con 160 mm</b> en 24 h: con CN 42 queda casi lleno, a unos 31 cm del vertedero; con CN 50 <b>vierte</b> unos 0,45 hm³, con un pico de <b>26 m³/s</b> (35 cm sobre el vertedero).</li>
     </ul>
-    <p class="note">Los casos con lluvia son hipotéticos: sirven para ver el margen. Los de 30 y 70 mm son el piso y el techo del aviso por tormentas que rigió hoy en otras zonas de la provincia. Con lo pronosticado el dique queda lejos del vertedero. Si se forma una tormenta fuerte, el mayor riesgo está en los arroyos que bajan directo a Río Ceballos y Unquillo sin pasar por el dique.</p>
-    <p>A las 14:49 el robot está en <b>Normal</b>, sin motivos. <b>Por el dique no hace falta avisar a Defensa Civil ni pedir una descarga preventiva.</b> Hasta las 21 conviene cuidarse de las ráfagas (ramas, cables y objetos sueltos), y volver a mirar el pronóstico antes del domingo 3. Mientras el robot no pueda leer las celdas del radar, no anticipa tormentas por esa vía: hay que mirar el radar aparte. Los avisos por ntfy según la lluvia y los niveles medidos siguen dependiendo de sensores que hoy responden.</p>
+    <p class="note">Los casos con lluvia son hipotéticos: sirven para ver el margen; ningún pronóstico consultado anuncia esos milímetros. Con lo pronosticado el dique queda lejos del vertedero. Si se forma una tormenta fuerte, el mayor riesgo está en los arroyos que bajan directo a Río Ceballos y Unquillo sin pasar por el dique.</p>
+    <p>A las 14:29 el robot está en <b>Normal</b>, sin motivos. <b>Por el dique no hace falta avisar a Defensa Civil ni pedir una descarga preventiva.</b> Conviene volver a mirar el pronóstico el sábado, antes de las lluvias probables del domingo 3. Mientras el robot no pueda leer las celdas del radar, no anticipa tormentas por esa vía: hay que mirar el radar aparte. Los avisos por ntfy según la lluvia y los niveles medidos siguen dependiendo de sensores que hoy responden.</p>
   </div>
 </section>
 
@@ -1002,7 +1002,7 @@ button:hover{border-color:var(--water)}
     <div><b>Cooperativa de Obras y Servicios de Río Ceballos</b><span>Planta potabilizadora La Quebrada, restricciones de consumo (Ordenanza 2495/2018).</span><nav><a href="https://www.cooprc.com.ar/" target="_blank" rel="noopener">cooprc.com.ar</a></nav></div>
     <div><b>Omixom · red de pluviómetros</b><span>Operador de las estaciones automáticas que usa APRHI.</span><nav><a href="https://www.omixom.com/" target="_blank" rel="noopener">omixom.com</a></nav></div>
     <div><b>APRHI · SIHM y Portal de Información Hídrica</b><span>243 estaciones automáticas con lecturas cada 10 minutos.</span><nav><a href="https://opendata.fi.uncoma.edu.ar/jornadasIDERA/trabajos/Suaya_et_al_SIHM.pdf" target="_blank" rel="noopener">Descripción del sistema</a></nav></div>
-    <div><b>Datos de esta actualización (30/12/2026)</b><span>Nivel del dique (14:30) y lluvias del estado que publicó el robot a las 14:49 (APRHI/OHMC); lluvia de 48 h de Open-Meteo, vía el robot. El sitio del SMN no se pudo leer directamente: la alerta y el pronóstico se tomaron de la prensa.</span><nav><a href="https://lucas22rivas.github.io/dique-la-quebrada/data/estado.json" target="_blank" rel="noopener">Datos del robot</a><a href="https://www.smn.gob.ar/pronostico/?loc=4864" target="_blank" rel="noopener">Pronóstico SMN (elegir Río Ceballos)</a><a href="https://www.smn.gob.ar/alertas_area?loc=811" target="_blank" rel="noopener">Alertas SMN para Córdoba</a><a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">Alertas SMN</a><a href="https://ruralnet.com.ar/alertas-meteorologicas-30-diciembre-2026/" target="_blank" rel="noopener">Zonas en alerta del SMN, con Colón por viento (Ruralnet)</a><a href="https://ruralnet.com.ar/pronostico-meteorologico-30-diciembre-1-enero-2027/" target="_blank" rel="noopener">Pronóstico del SMN del 30/12 al 1/1 (Ruralnet)</a><a href="https://perfil.com/cordoba/clima-en-cordoba-tras-el-temporal-rige-una-alerta-por-rafagas-de-hasta-75-kmh-este-miercoles-ap9mX6c5l3Uc" target="_blank" rel="noopener">Horarios de las alertas (Perfil)</a><a href="https://www.cadena3.com/noticia/clima/clima-en-cordoba-como-seguira-el-tiempo-este-miercoles-30-de-diciembre_626130" target="_blank" rel="noopener">Pronóstico hasta el 3/1 (Cadena 3)</a><a href="https://www.infobae.com/salud/ciencia/2026/12/30/que-es-una-supercelda-el-fenomeno-detras-del-temporal-de-lluvia-y-granizo-en-cordoba/" target="_blank" rel="noopener">El temporal del martes a la noche (Infobae)</a><a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a><a href="https://github.com/Lucas22Rivas/dique-la-quebrada/actions" target="_blank" rel="noopener">Corridas del robot</a></nav></div>
+    <div><b>Datos de esta actualización (31/12/2026)</b><span>Nivel del dique (14:20) y lluvias del estado que publicó el robot a las 14:29 (APRHI/OHMC); lluvia de 48 h de Open-Meteo, vía el robot. El sitio del SMN no se consultó directamente: las alertas y el pronóstico se tomaron de la prensa.</span><nav><a href="https://lucas22rivas.github.io/dique-la-quebrada/data/estado.json" target="_blank" rel="noopener">Datos del robot</a><a href="https://www.smn.gob.ar/pronostico/?loc=4864" target="_blank" rel="noopener">Pronóstico SMN (elegir Río Ceballos)</a><a href="https://www.smn.gob.ar/alertas_area?loc=811" target="_blank" rel="noopener">Alertas SMN para Córdoba</a><a href="https://www.smn.gob.ar/alertas" target="_blank" rel="noopener">Alertas SMN</a><a href="https://ruralnet.com.ar/alerta-amarilla-31-diciembre-2026/" target="_blank" rel="noopener">Zonas en alerta del SMN el 31/12 (Ruralnet)</a><a href="https://ruralnet.com.ar/pronostico-31-diciembre-2-enero-2027/" target="_blank" rel="noopener">Pronóstico oficial para el agro del 31/12 al 2/1 (Ruralnet)</a><a href="https://www.cadena3.com/noticia/clima/clima-en-cordoba-como-estara-el-tiempo-este-jueves-31-de-diciembre_626340" target="_blank" rel="noopener">Pronóstico hasta el 5/1 (Cadena 3)</a><a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a><a href="https://github.com/Lucas22Rivas/dique-la-quebrada/actions" target="_blank" rel="noopener">Corridas del robot</a></nav></div>
   </div>
 </section>
 
@@ -1062,13 +1062,13 @@ function simulate(o){
 // ---------- Registro de lluvias ----------
 const STATIONS=["Cuenca Alta Colanchanga","Los Hornillos","La Estancita (Salsipuedes)","Aº Los Quebrachitos (Unquillo)"];
 function isoDay(off){const d=new Date($("curDate").value||new Date());d.setDate(d.getDate()+off);return d.toISOString().slice(0,10)}
-const DATA_DATE="2026-12-30"; const K="_"+DATA_DATE;
-function exampleRows(){const ex=[["2026-12-24",[4,4,2,2]],["2026-12-25",[8.6,4.8,20.4,10.6]],["2026-12-26",[5.4,7.2,3.2,3]],["2026-12-27",[0,0,0,0]],["2026-12-28",[0,0,0,0]],["2026-12-29",[0,0,0,0]],["2026-12-30",[2.8,2.4,2.4,2]]];return ex.map(e=>({date:e[0],v:e[1].slice()}))}
+const DATA_DATE="2026-12-31"; const K="_"+DATA_DATE;
+function exampleRows(){const ex=[["2026-12-25",[8.6,4.8,20.4,10.6]],["2026-12-26",[5.4,7.2,3.2,3]],["2026-12-27",[0,0,0,0]],["2026-12-28",[0,0,0,0]],["2026-12-29",[0,0,0,0]],["2026-12-30",[2.8,2.4,2.4,2]],["2026-12-31",[0,0,0,0]]];return ex.map(e=>({date:e[0],v:e[1].slice()}))}
 const FC0=[0,0,0,0];
 let rows=store.get("lq_rain"+K,null);
 let fc=store.get("lq_fc"+K,FC0.slice());
 $("curDate").value=store.get("lq_date"+K,DATA_DATE);
-$("curLevel").value=store.get("lq_level"+K,-2.77);
+$("curLevel").value=store.get("lq_level"+K,-2.76);
 if(!rows)rows=exampleRows();
 const avg=a=>{const v=a.filter(x=>x!==""&&x!=null&&!isNaN(x)).map(Number);return v.length?v.reduce((s,x)=>s+x,0)/v.length:0};
 const avgB=a=>avg(a.slice(0,2)); // promedio de la cuenca: Colanchanga y Los Hornillos
@@ -1303,18 +1303,18 @@ renderRain();render15();runSim();update();
 </script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
-<script src="mapdata.js?v=myag1shr"></script>
-<script src="map3d.js?v=myag1shr"></script>
+<script src="mapdata.js?v=mybupwm5"></script>
+<script src="map3d.js?v=mybupwm5"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-<script src="monitor/nowcast.js?v=myag1shr"></script>
-<script src="radar.js?v=myag1shr"></script>
-<script src="monitor/engine.js?v=myag1shr"></script>
-<script src="monitor/ui.js?v=myag1shr"></script>
-<script src="monitor/historia-ui.js?v=myag1shr"></script>
-<script src="monitor/camara.js?v=myag1shr"></script>
-<script src="monitor/red-ui.js?v=myag1shr"></script>
-<script src="rio3d-data.js?v=myag1shr"></script>
-<script src="rio3d.js?v=myag1shr"></script>
+<script src="monitor/nowcast.js?v=mybupwm5"></script>
+<script src="radar.js?v=mybupwm5"></script>
+<script src="monitor/engine.js?v=mybupwm5"></script>
+<script src="monitor/ui.js?v=mybupwm5"></script>
+<script src="monitor/historia-ui.js?v=mybupwm5"></script>
+<script src="monitor/camara.js?v=mybupwm5"></script>
+<script src="monitor/red-ui.js?v=mybupwm5"></script>
+<script src="rio3d-data.js?v=mybupwm5"></script>
+<script src="rio3d.js?v=mybupwm5"></script>
 
 </body>
 </html>
